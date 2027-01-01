@@ -23,7 +23,7 @@ Plain HTML and CSS. All motion is CSS only, so the page keeps working after impo
 
 ## Credits
 
-Photos come from Wikimedia Commons and are cropped on the page:
+Photos come from Wikimedia Commons. They are resized and cropped:
 
 - Bruno Rijsman, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/): forest gorge, lakeside camp, Ala-Kul from above, hiker on the ridge
 - Adam Harangozó, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): yurts in Altyn Arashan, Arashan River
