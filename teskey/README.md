@@ -3,13 +3,14 @@
 A demo website for guided treks in the Tian Shan mountains above Lake Issyk-Kul.
 It was made as a portfolio sample, not for a client. The company and its name are fictional.
 
-**Live demo:** https://1899367.github.io/teskey/ (the site is in Russian)
+**Live demo:** [English](https://1899367.github.io/teskey/en/) · [Russian](https://1899367.github.io/teskey/)
 
 ## What is inside
 
 - **A moving first screen.** A marker follows the four-day Ala-Kul route. The altitude counter and the background photo change along with it: spruce forest, lake, pass, yurts, river.
 - **Four routes on one scale.** Each route is drawn as an elevation line, so length and height are easy to compare.
 - **Practical sections.** The trek day by day, the season, altitude safety, a packing list and a booking form.
+- **Two languages.** English and Russian pages with a switch in the header.
 - **Phone, tablet and desktop layouts.** Motion is switched off for visitors who ask their device to reduce it.
 
 ## How it is built

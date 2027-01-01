@@ -58,3 +58,5 @@ footer{padding:48px var(--pad);display:grid;grid-template-columns:4fr 4fr 4fr;ga
 .day3:after{animation:dd3 32s linear -14.4s infinite}@keyframes dd3{0%,37%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
 .day4:after{animation:dd4 32s linear -14.4s infinite}@keyframes dd4{0%,75%{transform:scaleX(0)}93%,100%{transform:scaleX(1)}}
 .hero:has(.track:hover) *,.hero:has(.track:hover) *:after{animation-play-state:paused}}
+.lang{display:flex;gap:2px;font-size:15px}.lang a,.lang span{display:grid;place-items:center;min-width:44px;min-height:44px;text-decoration:none}.lang span{font-weight:600;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}.lang a:hover{text-decoration:underline;text-underline-offset:6px}html[lang=en] .cnt:before{content:counter(a) "\00a0m"}@media(max-width:700px){.bar{gap:10px}}
+@media(min-width:701px){.d3>div{left:auto;width:min(36em,46vw)}}
