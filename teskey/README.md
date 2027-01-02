@@ -5,6 +5,8 @@ It was made as a portfolio sample, not for a client. The company and its name ar
 
 **Live demo:** [English](https://1899367.github.io/teskey/en/) · [Russian](https://1899367.github.io/teskey/)
 
+**Ten-page version (in Russian):** [live on Tilda](https://define-several-camel.tilda.ws) · [code](../teskey-site)
+
 ## What is inside
 
 - **A moving first screen.** A marker follows the four-day Ala-Kul route. The altitude counter and the background photo change along with it: spruce forest, lake, pass, yurts, river.
